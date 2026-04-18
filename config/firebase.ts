@@ -3,12 +3,12 @@ import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDRvxex_x8zMgG5NO3Tt1YTVU9-i09Z8_c",
-  authDomain: "blood-bank-app-d8336.firebaseapp.com",
-  projectId: "blood-bank-app-d8336",
-  storageBucket: "blood-bank-app-d8336.firebasestorage.app",
-  messagingSenderId: "757401482500",
-  appId: "1:757401482500:web:92851ba500e638bd5c4c51"
+  apiKey: "xxxxxxxxxxx",
+  authDomain: "xxxxxxxxxxxxxxxxx",
+  projectId: "xxxxxxxxxxxxxxxxx",
+  storageBucket: "xxxxxxxxxxxxxxxxxxxxx",
+  messagingSenderId: "xxxxxxxxxxxxx",
+  appId: "xxxxxxxxxxxxxxxxxxxx"
 };
 
 // Initialize Firebase
